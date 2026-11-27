@@ -5,12 +5,14 @@ import {
   ArrowDown,
   ArrowDownRight,
   ArrowUpRight,
+  Briefcase,
   Check,
   Code2,
   Compass,
   Copy,
   Database,
   Download,
+  FileText,
   Github,
   GraduationCap,
   Heart,
@@ -30,7 +32,7 @@ import {
 
 const linkedInUrl = "https://www.linkedin.com/in/yashwanthvadlakonda/";
 const githubUrl = "https://github.com/yashwantvadlakonda";
-const emailAddress = "yashwanthvadlakonda08@gmail.com";
+const emailAddress = "yashwanthvadlakonda@gmail.com";
 const footerSocialLinks = [
   {
     label: "LinkedIn",
@@ -58,7 +60,7 @@ const footerSocialLinks = [
   },
   {
     label: "Email",
-    href: "mailto:yashwanthvadlakonda@gmail.com",
+    href: `mailto:${emailAddress}`,
     external: false,
     icon: "mail",
   },
@@ -79,7 +81,7 @@ const projects = [
       "Built EduMatch, an AI-powered career guidance and college recommendation web application using React, FastAPI, and SQL to help students explore relevant academic and career paths.",
     contribution:
       "I built the web application with React, FastAPI, and SQL to guide students through academic and career options.",
-    stack: ["React.js", "FastAPI", "SQL", "Python", "Generative AI"],
+    stack: ["React", "FastAPI", "SQL", "Python", "Generative AI"],
     demoUrl: "https://yashwantvadlakonda.github.io/EduMatch/",
     sourceUrl: "https://github.com/yashwantvadlakonda/EduMatch",
     tags: ["AI-powered guidance", "College discovery", "Career pathways"],
@@ -104,7 +106,7 @@ const projects = [
     category: "OPEN SOURCE · GENERATIVE AI",
     status: "Live",
     timeline: "Nov 2026 – Present",
-    associatedWith: "Auroras Technological and Research Institute (ATRI) · B.Tech CSE - AI & ML",
+    associatedWith: "Aurora's Technological and Research Institute (ATRI) · B.Tech CSE - AI & ML",
     summary:
       "An open-source AI content generation web app powered by Qwen 2.5 with a Gradio UI deployed on Hugging Face Spaces, allowing users to enter a topic or idea and generate LinkedIn posts, Twitter/X threads, and email newsletters without configuring external API keys. Built after resolving API key and rate-limit challenges during the Qwen × Kramer's Community event in Hyderabad.",
     contribution:
@@ -135,7 +137,7 @@ const projects = [
     category: "PYTHON · GAMES",
     status: "Completed",
     timeline: "Sep 2025 – Dec 2025",
-    associatedWith: "Student at Auroras Technological and Research Institute (ATRI)",
+    associatedWith: "Student at Aurora's Technological and Research Institute (ATRI)",
     contributors: "Rám Shankar",
     problem:
       "Classic board games often lack adjustable AI difficulty levels, custom player setups, or accessible browser play alongside desktop versions.",
@@ -156,7 +158,7 @@ const skillGroups = [
   {
     title: "Frontend",
     icon: Layers3,
-    skills: ["HTML", "CSS", "JavaScript", "React.js", "Tailwind CSS"],
+    skills: ["HTML5", "CSS3", "JavaScript", "React", "Tailwind CSS"],
   },
   {
     title: "Backend",
@@ -166,17 +168,62 @@ const skillGroups = [
   {
     title: "Data & analytics",
     icon: Database,
-    skills: ["MySQL", "PostgreSQL", "Supabase", "Power BI"],
+    skills: ["MySQL", "PostgreSQL", "Supabase", "Power BI", "Tableau"],
   },
   {
     title: "AI & machine learning",
     icon: Sparkles,
     skills: ["ML fundamentals", "Generative AI", "LLM exploration", "RAG fundamentals"],
   },
-  { title: "Developer tools", icon: Wrench, skills: ["Git", "GitHub"] },
+  {
+    title: "Developer tools",
+    icon: Wrench,
+    skills: ["Git", "GitHub", "VS Code", "Render", "Vercel", "Netlify", "Hugging Face Spaces"],
+  },
 ];
 
 const experiences = [
+  {
+    eyebrow: "PART-TIME · ABHIYANTRIX",
+    title: "Campus Delegate — AbhiyantriX",
+    meta: "Hyderabad, Telangana, India",
+    detail:
+      "Representing AbhiyantriX on campus by connecting with students, promoting initiatives, encouraging participation in activities, and contributing to building a stronger student and technology community.",
+    icon: Sparkles,
+    date: "Nov 2026 – Present",
+    documents: [
+      { label: "View Proof", href: "./certificates/abyinatri.jpg" },
+    ],
+  },
+  {
+    eyebrow: "PART-TIME · UNSTOP",
+    title: "Unstop Campus Champion — Unstop",
+    meta: "Hyderabad, Telangana, India",
+    detail:
+      "Serving as an Unstop Campus Champion at Aurora Deemed to be University, representing Unstop on campus, organizing competitions, hackathons, workshops, and campus activities, collaborating with college clubs and student leaders, driving student participation in Unstop opportunities, and working with Team Unstop on campus campaigns.",
+    icon: GraduationCap,
+    date: "Sep 2026 – Present",
+    documents: [
+      { label: "Onboarding Letter", href: "./certificates/unstop.png" },
+    ],
+  },
+  {
+    eyebrow: "INTERNSHIP · RAMANASOFT",
+    title: "Full-Stack Developer Intern — RamanaSoft",
+    meta: "Ameerpet, Telangana, India",
+    bullets: [
+      "Worked on full-stack development tasks using React and Python.",
+      "Developed and improved web application features.",
+      "Used Git and GitHub for version control and project collaboration.",
+      "Gained practical experience in frontend and backend development.",
+    ],
+    icon: Briefcase,
+    date: "May 2026 – Jun 2026",
+    documents: [
+      { label: "Offer Letter", href: "./certificates/Offer-letter (1)_page-0001.jpg" },
+      { label: "Experience / Completion Letter", href: "./certificates/Experience-Letter (1)_page-0001.jpg" },
+    ],
+  },
   {
     eyebrow: "IDEATHON · HYDERABAD",
     title: "3rd Prize — Shipaton 2026",
@@ -185,14 +232,8 @@ const experiences = [
     date: "2026",
   },
   {
-    eyebrow: "CAMPUS AMBASSADOR",
-    title: "Unstop Campus Ambassador",
-    detail: "Representing Unstop through a student-facing campus ambassador initiative.",
-    icon: GraduationCap,
-  },
-  {
     eyebrow: "COMMUNITY INVOLVEMENT",
-    title: "Kramers Community",
+    title: "Kramer's Community",
     detail: "Connecting with peers through technical community activities and collaboration.",
     icon: Heart,
   },
@@ -286,7 +327,7 @@ const credentials = [
     featured: true,
   },
   {
-    title: "Python (Basic) Certificate",
+    title: "Python (Basics) Certificate",
     issuer: "HackerRank",
     date: "June 2026",
     id: "056b3b30990b",
@@ -735,7 +776,7 @@ function App() {
           </section>
 
           <section className="work section-wrap section-block" id="work">
-            <SectionHeading index="03" eyebrow="SELECTED PROJECTS" title={<>Ideas, made<br /><span className="muted-heading">a little more real.</span></>} note="Four project snapshots: the problem, my focus, known technology, and current status." />
+            <SectionHeading index="03" eyebrow="SELECTED PROJECTS" title={<>Ideas, made<br /><span className="muted-heading">a little more real.</span></>} note="Five project snapshots: the problem, my focus, known technology, and current status." />
             <div className="projects-grid">{projects.map((project) => <ProjectCard project={project} key={project.name} />)}</div>
             <Reveal className="projects-footnote">
               <Github size={15} /><span>More experiments and code on GitHub.</span>
@@ -744,13 +785,42 @@ function App() {
           </section>
 
           <section className="journey section-wrap section-block" id="journey">
-            <SectionHeading index="04" eyebrow="MILESTONES & COMMUNITY" title={<>Learning alongside<br /><span className="muted-heading">other builders.</span></>} note="A prize, a campus ambassador initiative, and ongoing participation in technical communities." />
+            <SectionHeading index="04" eyebrow="EXPERIENCE &amp; COMMUNITY" title={<>Learning alongside<br /><span className="muted-heading">other builders.</span></>} note="Internships, campus leadership roles, hackathon awards, and active technical community involvement." />
             <div className="journey-grid">
               <div className="timeline">
-                {experiences.map(({ eyebrow, title, detail, icon: Icon, date }, index) => (
+                {experiences.map(({ eyebrow, title, meta, detail, bullets, icon: Icon, date, documents }, index) => (
                   <Reveal className="timeline-item" key={title} delay={index * 0.05}>
                     <div className="timeline-marker"><Icon size={16} /></div>
-                    <div className="timeline-copy"><span>{eyebrow}</span><h3>{title}</h3><p>{detail}</p></div>
+                    <div className="timeline-copy">
+                      <span>{eyebrow}</span>
+                      <h3>{title}</h3>
+                      {meta && <small className="timeline-meta">{meta}</small>}
+                      {detail && <p>{detail}</p>}
+                      {bullets && (
+                        <ul className="timeline-bullets">
+                          {bullets.map((point) => (
+                            <li key={point}>{point}</li>
+                          ))}
+                        </ul>
+                      )}
+                      {documents && (
+                        <div className="timeline-docs">
+                          {documents.map((doc) => (
+                            <a
+                              className="timeline-doc-link"
+                              key={doc.href}
+                              href={doc.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              <FileText size={13} aria-hidden="true" />
+                              <span>{doc.label}</span>
+                              <ArrowUpRight size={12} aria-hidden="true" />
+                            </a>
+                          ))}
+                        </div>
+                      )}
+                    </div>
                     {date && <span className="timeline-date">{date}</span>}
                   </Reveal>
                 ))}
@@ -759,6 +829,11 @@ function App() {
                 <div className="community-card-top"><span>BEYOND THE CODE</span><span className="community-star">✳</span></div>
                 <h3>Good technology is a team sport.</h3>
                 <p>I enjoy spaces where students share ideas, learn from one another, and find people to build with—from campus initiatives to technical communities.</p>
+                <ul className="community-highlights">
+                  <li><strong>Campus initiatives:</strong> Connecting students with hackathons, workshops, and collaborative campaigns.</li>
+                  <li><strong>Community collaboration:</strong> Participating in Kramer&apos;s Community and Hyderabad developer meetups.</li>
+                  <li><strong>Hackathons &amp; events:</strong> Ideathon building (Shipaton 2026) and open-source sprints like Hacktoberfest Hack Day.</li>
+                </ul>
                 <div className="community-chips"><span>Student communities</span><span>Campus initiatives</span><span>Hackathons</span><span>Technical workshops</span></div>
                 <div className="community-footer"><MessageCircle size={16} /><span>Always up for a good conversation about what you&apos;re building.</span></div>
               </Reveal>
@@ -813,7 +888,7 @@ function App() {
             ) : (
               <div className="credential-empty">No credentials match this search. Try another name or organization.</div>
             )}
-            <p className="credential-disclaimer">Credentials include participation and course-completion achievements as well as a skills certification. The HackerRank Python (Basic) certificate is expired and is not presented as active.</p>
+            <p className="credential-disclaimer">Credentials include participation and course-completion achievements as well as a skills certification.</p>
           </section>
 
           <section className="contact section-wrap section-block" id="contact">

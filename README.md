@@ -123,8 +123,9 @@ A classic Tic-Tac-Toe desktop application built in Python with Tkinter alongside
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
-### AI, ML & Developer Tools
+### AI, ML, Developer Tools & Deployment
 ![ML Fundamentals](https://img.shields.io/badge/ML_Fundamentals-6366F1?style=flat-square)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8B5CF6?style=flat-square)
 ![LLMs & RAG](https://img.shields.io/badge/LLMs_%26_RAG-4F46E5?style=flat-square)
@@ -132,6 +133,9 @@ A classic Tic-Tac-Toe desktop application built in Python with Tkinter alongside
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 | Domain | Technologies |
@@ -139,9 +143,9 @@ A classic Tic-Tac-Toe desktop application built in Python with Tkinter alongside
 | **Programming** | Python, C, C++ |
 | **Frontend** | HTML5, CSS3, JavaScript, React.js, Tailwind CSS, Bootstrap |
 | **Backend** | FastAPI, Node.js, Express.js |
-| **Data & Analytics** | MySQL, PostgreSQL, Supabase, Power BI |
+| **Data & Analytics** | MySQL, PostgreSQL, Supabase, Power BI, Tableau |
 | **AI & Machine Learning** | ML Fundamentals, Generative AI, LLM Exploration, RAG Fundamentals, Qwen 2.5, Gradio |
-| **Tools & Ecosystem** | Git, GitHub, Vite, Framer Motion, Hugging Face Spaces |
+| **Developer Tools & Hosting** | Git, GitHub, Render, Vercel, Netlify, Hugging Face Spaces, Vite, Framer Motion |
 
 ---
 
@@ -167,7 +171,7 @@ A classic Tic-Tac-Toe desktop application built in Python with Tkinter alongside
 | Certificate of Participation in Logo Time Machine of Unstop Quizverse 2026 | Unstop | Participation | Aug 2026 | [View](https://unstop.com/certificate-preview/03a60c10-666e-4e72-8df5-0746cf1a346d) |
 | GitHub Basics | Simplilearn | Course Completion | Jun 2026 | [View](https://lms.simplilearn.com/courses/8209/GitHub%20Basics/certificate/download-skillup) |
 | Certificate of Completion \| Master Git Today | Unstop | Course Completion | Jun 2026 | [View](https://unstop.com/certificate-preview/980dda88-7c29-425a-893c-6ad038e5a9b6) |
-| Python (Basic) Certificate | HackerRank | Skills Certification *(Expired)* | Jun 2026 | [View](https://www.hackerrank.com/certificates/056b3b30990b) |
+| Python (Basics) Certificate | HackerRank | Skills Certification | Jun 2026 | [View](https://www.hackerrank.com/certificates/056b3b30990b) |
 | Dynamic Public Speaking | University of Washington | Specialization Completion | May 2026 | [View](https://www.coursera.org/account/accomplishments/specialization/XGNAJ07BT011) |
 
 ---
