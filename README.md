@@ -2,46 +2,41 @@
 
 ### Building ideas into digital experiences.
 
-I'm **Yashwanth Vadlakonda**, a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence & Machine Learning at Aurora Higher Education and Research Academy, Hyderabad.
+I'm **Yashwanth Vadlakonda**, a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence & Machine Learning at **Aurora Higher Education and Research Academy, Hyderabad**.
 
-I enjoy building practical web applications, exploring AI-powered solutions, and turning ideas into meaningful digital experiences.
+I'm passionate about building practical web applications, exploring AI-powered solutions, and turning ideas into meaningful digital experiences.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_GITHUB_URL)
+<p align="left">
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/yashwanthvadlakonda">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/yashwantvadlakonda">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## ✦ About the Project
+## ✦ About Me
 
-This repository contains my personal developer portfolio, designed and developed using **React.js**.
-
-It showcases my technical journey, selected projects, skills, achievements, certifications, and experiences as an aspiring software developer and AI & ML enthusiast.
-
-The portfolio is more than a collection of projects — it's a snapshot of what I'm learning, building, and exploring.
-
-## ✦ What's Inside?
-
-| Section | Description |
-|---|---|
-| About Me | My background, education, and interests |
-| Skills | Programming, frontend, backend, data, and AI technologies |
-| Projects | Selected projects with descriptions and technology stacks |
-| Achievements | Hackathons, ideathons, and community involvement |
-| Certifications | Learning credentials and technical achievements |
-| Contact | Connect with me for internships and collaborations |
+- 🎓 B.Tech CSE (AI & ML) student — Class of 2029.
+- 📍 Hyderabad, Telangana, India.
+- 💻 Interested in Full-Stack Development and Software Engineering.
+- 🤖 Exploring Artificial Intelligence, Machine Learning, and Generative AI.
+- 🚀 Learning by building projects and participating in hackathons.
+- 🤝 Open to internships, collaborations, and learning opportunities.
 
 ## ✦ Featured Projects
-
-A selection of projects featured in my portfolio.
 
 ### 01. EduMatch
 **AI & Education**
 
 An AI-powered career guidance and college recommendation platform designed to help students explore academic and career opportunities.
 
-- Developed using React, FastAPI, Python, and SQL.
-- Focused on making academic and career exploration easier.
+**Tech Stack:** React.js · FastAPI · Python · SQL · Generative AI
 
 ### 02. Campus Connect
 **Campus Community & Collaboration**
@@ -57,25 +52,25 @@ An AI-powered content generation application using Qwen 2.5 and Gradio.
 - Built using Python and Gradio.
 - Deployed on Hugging Face Spaces.
 
+**Tech Stack:** Python · Qwen 2.5 · Gradio · Hugging Face Spaces · LLMs
+
 ### 04. Personal Web Development Portfolio
 **Frontend Development**
 
-A responsive portfolio built with HTML5, CSS3, and Bootstrap to showcase my early web development projects and technical skills.
+A responsive personal portfolio built using HTML5, CSS3, and Bootstrap to showcase technical skills, academic projects, and resume details.
+
+**Tech Stack:** HTML5 · CSS3 · Bootstrap
 
 ### 05. Tic-Tac-Toe Game
 **Python & Game Development**
 
-A Tic-Tac-Toe game featuring single-player AI, two-player mode, and three difficulty levels.
+An interactive Tic-Tac-Toe game featuring single-player AI, two-player mode, and three difficulty levels.
 
-- Built using Python and Tkinter.
-- Includes Easy, Medium, and Hard AI difficulty levels.
-- Also features a browser-based version.
+**Tech Stack:** Python · Tkinter · GitHub Pages
 
 ---
 
 ## ✦ Technology Stack
-
-Technologies and tools I work with and continue to explore.
 
 **Programming Languages**
 
@@ -99,16 +94,16 @@ Technologies and tools I work with and continue to explore.
 
 **AI & Data**
 
-![Generative AI](https://img.shields.io/badge/Generative%20AI-8B5CF6?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8B5CF6?style=flat-square)
 ![Qwen](https://img.shields.io/badge/Qwen-6E56CF?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white)
 
 **Developer Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
@@ -116,64 +111,55 @@ Technologies and tools I work with and continue to explore.
 
 - 🏆 **3rd Prize — Shipaton 2026:** Hyderabad Ideathon hosted at DevX.
 - 🌐 **Unstop Campus Champion:** Participating in student community initiatives.
-- 🤝 **Kramers Community:** Engaging in technical activities and collaboration.
-- 💻 **Hacktoberfest:** Participated in Hack Day Hyderabad.
-- 🚀 **Technical Communities:** Exploring hackathons, workshops, and developer communities.
-
-## ✦ Certifications & Learning
-
-Some of my learning milestones include:
-
-- Python (Basic) — HackerRank
-- GitHub Basics — Simplilearn
-- Power BI for Beginners — Simplilearn
-- Prompt Design in Agent Platform — Google
-- MongoDB Overview — MongoDB
-- Master Git Today — Unstop
-- Dynamic Public Speaking — University of Washington
-- ChatGPT AI QuizOff — Unstop
-- Hacktoberfest Hack Day — Participation
-- Logo Time Machine — Unstop Quizverse
-
-*Credentials include course completions, participation certificates, and skill-based achievements.*
+- 🤝 **Kramers Community:** Technical activities and collaboration.
+- 💻 **Hacktoberfest:** Hack Day Hyderabad participant.
+- 🚀 **Technical Communities:** Workshops, hackathons, and collaborative learning.
 
 ---
 
-## ✦ Getting Started
+## ✦ Certifications & Learning
 
-Want to explore or run this portfolio locally?
+| Certification | Organization |
+|---|---|
+| Python (Basic) | HackerRank |
+| GitHub Basics | Simplilearn |
+| Power BI for Beginners | Simplilearn |
+| Prompt Design in Agent Platform | Google |
+| MongoDB Overview | MongoDB |
+| Master Git Today | Unstop |
+| Dynamic Public Speaking | University of Washington |
+| ChatGPT AI QuizOff | Unstop |
+| Hacktoberfest Hack Day | Hacktoberfest |
+| Logo Time Machine | Unstop Quizverse |
 
-**Prerequisites**
-- Node.js
-- npm
-- Git
+*Includes participation certificates, course completions, and skills-based credentials.*
 
-**Installation**
-
-```bash
-# Clone the repository
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-# Navigate to the project
-cd https://github.com/yashwantvadlakonda/yashwanthyadav
-
-# Install dependencies
-npm install
-
-# Start the development server
-npm run dev
-```
-
-*Note: The commands above assume your React project uses Vite. Adjust the development command if your project uses a different setup.*
+---
 
 ## ✦ Connect With Me
 
-I'm open to internships, collaborative projects, hackathons, and opportunities to learn and contribute.
+I'm always interested in meeting developers, collaborating on interesting projects, and exploring internship opportunities.
 
-- **Portfolio:** YOUR_PORTFOLIO_URL
-- **LinkedIn:** YOUR_LINKEDIN_URL
-- **GitHub:** YOUR_GITHUB_URL
-- **Location:** Hyderabad, India
+<p align="left">
+  <a href="https://www.linkedin.com/in/yashwanthvadlakonda">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/yashwantvadlakonda">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://x.com/Yashwanth54855">
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x" />
+  </a>
+  <a href="https://www.instagram.com/yashwanth_yadav_1208/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+**Email:** [yashwanthvadlakonda@gmail.com](mailto:yashwanthvadlakonda@gmail.com)
+
+**Phone:** +91 9440584274
+
+**Location:** Hyderabad, India
 
 ---
 
